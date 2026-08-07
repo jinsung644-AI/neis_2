@@ -1,0 +1,6 @@
+{
+  "name": "EduSlide AI - 교과서 PDF 수업 PPT 자동 생성기",
+  "description": "교과서 PDF 파일을 업로드하여 AI 제미나이 기반으로 수업목표, 본문 요약, 핵심개념, 탐구퀴즈, 교사대본을 포함한 수업용 PPT를 자동 생성하고 PPTX로 다운로드하는 에듀테크 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
